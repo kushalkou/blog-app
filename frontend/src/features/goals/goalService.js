@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const API_URL = 'http://localhost:5001/api/goals/'
+const API_URL = 'https://blog-app-backend-i239.onrender.com/api/goals/'
 
 // Create new goal
 const createGoal = async (goalData, token) => {
